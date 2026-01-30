@@ -32,8 +32,8 @@ Work experience
   
 Skills
 ======
-* Cisco Operating Basics
 * Cisco Basics
+* Cisco Operating Basics
   * Cisco Networking Basics
  
 Publications
