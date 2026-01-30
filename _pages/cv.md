@@ -11,16 +11,14 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Immoklaee High School 2017-2021
+* High School Diploma
+* Immokale Technical College 2025-2026
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* May - August 2022 BackBay Construction
+  
 
 * Fall 2015: Research Assistant
   * GitHub University
@@ -34,13 +32,10 @@ Work experience
   
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
-
+* Cisco Operating Basics
+* Cisco Basics
+  * Cisco Networking Basics
+ 
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
